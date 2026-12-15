@@ -2,6 +2,7 @@
   "values": [
     "minecraft:blindness",
     "minecraft:darkness",
+    "minecraft:freezing",
     "minecraft:hunger",
     "minecraft:infested",
     "minecraft:instant_damage",
