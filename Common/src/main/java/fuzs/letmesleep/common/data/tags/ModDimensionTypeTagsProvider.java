@@ -1,6 +1,6 @@
 package fuzs.letmesleep.common.data.tags;
 
-import fuzs.letmesleep.common.init.ModRegistry;
+import fuzs.letmesleep.common.init.ModTags;
 import fuzs.puzzleslib.common.api.data.v3.core.DataProviderContext;
 import fuzs.puzzleslib.common.api.data.v3.tags.AbstractTagsProvider;
 import net.minecraft.core.HolderLookup;
@@ -16,6 +16,6 @@ public class ModDimensionTypeTagsProvider extends AbstractTagsProvider<Dimension
 
     @Override
     public void addTags(HolderLookup.Provider context) {
-        this.tag(ModRegistry.OVERRIDES_BED_RULE_DIMENSION_TYPE_TAG).add(BuiltinDimensionTypes.OVERWORLD);
+        this.tag(ModTags.DimensionTypes.OVERRIDES_BED_RULE_DIMENSION_TYPE_TAG).add(BuiltinDimensionTypes.OVERWORLD);
     }
 }

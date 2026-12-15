@@ -2,7 +2,7 @@ package fuzs.letmesleep.common.handler;
 
 import fuzs.letmesleep.common.LetMeSleep;
 import fuzs.letmesleep.common.config.ServerConfig;
-import fuzs.letmesleep.common.init.ModRegistry;
+import fuzs.letmesleep.common.init.ModTags;
 import net.minecraft.core.Holder;
 import net.minecraft.world.attribute.BedRule;
 import net.minecraft.world.attribute.EnvironmentAttributeMap;
@@ -16,7 +16,7 @@ public final class BedRuleHandler {
     }
 
     public static void modifyDimensionAttributes(Holder<DimensionType> dimensionType, EnvironmentAttributeMap.Builder attributes) {
-        if (!dimensionType.is(ModRegistry.OVERRIDES_BED_RULE_DIMENSION_TYPE_TAG)) {
+        if (!dimensionType.is(ModTags.DimensionTypes.OVERRIDES_BED_RULE_DIMENSION_TYPE_TAG)) {
             return;
         }
 

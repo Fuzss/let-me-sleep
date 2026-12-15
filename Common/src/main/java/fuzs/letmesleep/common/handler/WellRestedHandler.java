@@ -3,6 +3,7 @@ package fuzs.letmesleep.common.handler;
 import fuzs.letmesleep.common.LetMeSleep;
 import fuzs.letmesleep.common.config.ServerConfig;
 import fuzs.letmesleep.common.init.ModRegistry;
+import fuzs.letmesleep.common.init.ModTags;
 import fuzs.letmesleep.common.world.effect.MobEffectTemplate;
 import fuzs.multiloaderdataextensions.common.api.v2.DataMapLookup;
 import net.minecraft.core.Holder;
@@ -33,7 +34,7 @@ public class WellRestedHandler {
             }
 
             Registry<MobEffect> registry = serverPlayer.registryAccess().lookupOrThrow(Registries.MOB_EFFECT);
-            registry.getTagOrEmpty(ModRegistry.CLEARED_WHEN_WAKING_UP_MOB_EFFECT_TAG)
+            registry.getTagOrEmpty(ModTags.MobEffects.CLEARED_WHEN_WAKING_UP_MOB_EFFECT_TAG)
                     .forEach(serverPlayer::removeEffect);
             for (Map.Entry<ResourceKey<MobEffect>, MobEffectTemplate> entry : DataMapLookup.getDataMap(registry,
                     ModRegistry.WAKE_UP_EFFECTS_DATA_MAP_TYPE).entrySet()) {

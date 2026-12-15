@@ -2,7 +2,7 @@ package fuzs.letmesleep.common.handler;
 
 import fuzs.letmesleep.common.LetMeSleep;
 import fuzs.letmesleep.common.config.ServerConfig;
-import fuzs.letmesleep.common.init.ModRegistry;
+import fuzs.letmesleep.common.init.ModTags;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
 import net.minecraft.util.Util;
@@ -36,7 +36,7 @@ public class LetMeSleepHandler {
     }
 
     public static boolean isPreventingPlayerRest(Mob mob, ServerLevel serverLevel, Player player) {
-        if (mob.is(ModRegistry.NEVER_PREVENTS_PLAYER_REST_ENTITY_TYPE_TAG)) {
+        if (mob.is(ModTags.EntityTypes.NEVER_PREVENTS_PLAYER_REST_ENTITY_TYPE_TAG)) {
             return false;
         }
 

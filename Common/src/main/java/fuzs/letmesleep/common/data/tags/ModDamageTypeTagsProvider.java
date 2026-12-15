@@ -1,6 +1,6 @@
 package fuzs.letmesleep.common.data.tags;
 
-import fuzs.letmesleep.common.init.ModRegistry;
+import fuzs.letmesleep.common.init.ModTags;
 import fuzs.puzzleslib.common.api.data.v3.core.DataProviderContext;
 import fuzs.puzzleslib.common.api.data.v3.tags.AbstractTagsProvider;
 import net.minecraft.core.HolderLookup;
@@ -16,7 +16,7 @@ public class ModDamageTypeTagsProvider extends AbstractTagsProvider<DamageType> 
 
     @Override
     public void addTags(HolderLookup.Provider provider) {
-        this.tag(ModRegistry.NO_SLEEPING_INTERRUPTION_DAMAGE_TYPE_TAG)
+        this.tag(ModTags.DamageTypes.NO_SLEEPING_INTERRUPTION_DAMAGE_TYPE_TAG)
                 .add(DamageTypes.MAGIC)
                 .add(DamageTypes.INDIRECT_MAGIC);
     }

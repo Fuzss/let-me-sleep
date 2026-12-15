@@ -1,6 +1,6 @@
 package fuzs.letmesleep.common.data.tags;
 
-import fuzs.letmesleep.common.init.ModRegistry;
+import fuzs.letmesleep.common.init.ModTags;
 import fuzs.puzzleslib.common.api.data.v3.core.DataProviderContext;
 import fuzs.puzzleslib.common.api.data.v3.tags.AbstractTagsProvider;
 import net.minecraft.core.HolderLookup;
@@ -15,6 +15,6 @@ public class ModEntityTypeTagsProvider extends AbstractTagsProvider<EntityType<?
 
     @Override
     public void addTags(HolderLookup.Provider provider) {
-        this.tag(ModRegistry.NEVER_PREVENTS_PLAYER_REST_ENTITY_TYPE_TAG);
+        this.tag(ModTags.EntityTypes.NEVER_PREVENTS_PLAYER_REST_ENTITY_TYPE_TAG);
     }
 }
